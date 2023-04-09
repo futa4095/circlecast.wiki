@@ -8,6 +8,7 @@
 - Ruby on Rails
 - Ruby
 - RSpec
+- Rubocop
 
 ### インフラ
 - Vercel or Cloudflare
@@ -17,7 +18,8 @@
 - PostgreSQL
 
 ### CI
--
+- GitHub Actions
 
-### テスト
-- 
+### 他
+- 認証
+- オブジェクトストレージ
